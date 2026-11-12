@@ -1,0 +1,301 @@
+<html>
+<html>
+<head>
+
+<title>Тесты</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link href="mainpage.css" rel="stylesheet" type="text/css">
+<link href="styles/fon.css" rel="stylesheet" type="text/css">
+<SCRIPT>
+<!--//
+function playHome() {
+  document.all.sound.src = "1.wav"
+//Адрес композиции
+} 
+//-->
+</SCRIPT>
+<BGSOUND id="sound">
+
+</head>
+
+<body class='fon' onLoad="playHome()">
+<br>
+<center><font face="Arial" style="font-size: 12pt">
+  <center><span class=head1><b>МЕТОДИЧЕСКИЕ УКАЗАНИЯ К ВЫПОЛНЕНИЮ ЛАБОРАТОРНЫХ РАБОТ</b></span></center>
+<span class=text></center></font><font face="Arial" style="font-size: 11pt">
+<p>&nbsp&nbsp&nbsp&nbsp&nbsp&nbspКомпьютерный лабораторный практикум включает 37 работ,  выполняемых  в программной среде моделирования и анализа схем электронных устройств NI Multisim 10 с использованием инструментария Labworks для проведения работ в типовом дисплейном классе. <br>
+
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbspПо умолчанию программная среда NI Multisim 10 (MS10) устанавливается в директорию C:\Program Files\National Instruments\Circuit Design Suite 10.0\multisim.exe.
+<br>&nbsp&nbsp&nbsp&nbsp&nbsp&nbspПpи первом запуске комплекса LabWorks на экран дисплея выводится диалоговое окно, в поле которого нужно прописать путь к файлу <b>multisim.exe</b>. Если на вашем ПК установлена ОС Microsoft Vista, то инсталляцию среды Multisim 10 и запись пути к файлу <b>multisim.exe</b> должен проводить <b>администратор</b> или пользователь при работе в режиме администратора.<br>
+&nbsp&nbsp&nbsp&nbsp&nbsp&nbspПрописать (скорректировать) путь к файлу <b>multisim.exe</b> также можно в открывающемся окне после щёлчка мышью на заставке <b>Пропишите путь к среде MS10</b> пользовательского интерфейса LabWorks. 
+   <br><b><font size=4>&nbsp&nbsp&nbsp&nbsp&nbspПримечание.</font></b> Экспериментальная часть лабораторных работ 19 и 20 выполняется на моделях, разработанных в других средах.
+<br><b><font size=4>&nbsp&nbsp&nbsp&nbsp&nbspВнимание!</b><font size=3> <font face="Arial" style="font-size: 11pt"> Вы можете вывести на экран в формате MS Word и распечатать описание любой лабораторной работы из приведенного ниже перечня работ, щёлкнув мышью на её названии. </font></i>
+
+
+<script LANGUAGE="JavaScript">
+<!--
+var total=1;
+var db = new Array();
+
+// -- Enter Values Here --
+// Format: dbAdd(parent[true|false] , description, URL [blank for nohref], level , TARGET [blank for "content"], new? [1=yes])
+dbAdd( false , " 1. Измерение электрических величин и параметров элементов электрических цепей. " , "DOC/LR1.DOC" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 2. Мост постоянного тока. " , "DOC/LR2.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 3. Линейная цепь постоянного тока с двумя источниками напряжения. " , "DOC/LR3.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 4. Разветвлённые цепи постоянного тока. " , "DOC/LR4.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 5. Активный двухполюсник в цепи постоянного тока. " , "DOC/LR5.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 6. Неразветвлённые цепи синусоидального тока. " , "DOC/LR6.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 7. Разветвлённая цепь синусоидального тока. " , "DOC/LR7.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 8. Резонансы в цепях синусоидального тока. " , "DOC/LR8.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 9. Индуктивно связанные цепи. " , "DOC/LR9.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 10. Пассивный четырёхполюсник. " , "DOC/LR10.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 11. Трёхфазные цепи. " , "DOC/LR11.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 12. Нелинейная цепь постоянного тока. " , "DOC/LR12.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 13. Линейная цепь с зависимыми источниками питания. " , "DOC/LR13.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 14. Переходные процессы в неразветвлённых электрических цепях. " , "DOC/LR14.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 15. Магнитные цепи постоянного тока. " , "DOC/LR15.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 16. Линейная электрическая цепь с несинусоидальной периодической ЭДС. " , "DOC/LR16.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 17. Временные характеристики линейных электрических цепей. " , "DOC/LR17.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 18. Однофазный трансформатор. " , "DOC/LR18.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 19. Асинхронные двигатели. " , "DOC/LR19.doc" , 0 , "_mainFrame" , 0)
+
+
+dbAdd( false , " 20. Двигатели постоянного тока параллельного возбуждения. " , "DOC/LR20.doc" , 0 , "_mainFrame" , 0)
+
+dbAdd( false , " 21. Полупроводниковые диод, стабилитрон, тиристор. " , "DOC/LR21.doc" , 0 , "_mainFrame" , 0)
+
+
+dbAdd( false , " 22. Однофазные полупроводниковые выпрямители. " , "DOC/LR22.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 23. Биполярные и полевые транзисторы. " , "DOC/LR23.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 24. Простейшие транзисторные усилители. " , "DOC/LR24.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 25. Электронные устройства на операционных усилителях. " , "DOC/LR25.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 26. Аналоговые компараторы напряжения. " , "DOC/LR26.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 27. Мультивибраторы. " , "DOC/LR27.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 28. Генераторы синусоидальных колебаний. " , "DOC/LR28.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 29. Логические элементы и схемы. " , "DOC/LR29.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 30. Преобразователи кодов. " , "DOC/LR30.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 31. Цифровой компаратор. " , "DOC/LR31.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 32. Триггеры. " , "DOC/LR32.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 33. Регистры. " , "DOC/LR33.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 34. Счётчики. " , "DOC/LR34.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 35. Цифроаналоговый преобразователь. " , "DOC/LR35.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 36. Аналого-цифровой преобразователь. " , "DOC/LR36.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 37. Оптоэлектронные приборы и устройства. " , "DOC/LR37.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 38. Не записана. " , "DOC/LR38.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 39. Не записана. " , "DOC/LR39.doc" , 0 , "_mainFrame" , 0)
+dbAdd( false , " 40. Не записана " , "DOC/LR40.doc" , 0 , "_mainFrame" , 0)
+ // dbAdd( false , "" , "" , 0 , "" , 0)
+
+// -- End modifications --
+
+// Get current cookie setting
+var current=getCurrState()
+function getCurrState() {
+  var label = "currState="
+  var labelLen = label.length
+  var cLen = document.cookie.length
+  var i = 0
+  while (i < cLen) {
+    var j = i + labelLen
+    if (document.cookie.substring(i,j) == label) {
+      var cEnd = document.cookie.indexOf(";",j)
+      if (cEnd == -1) { cEnd = document.cookie.length }
+      return unescape(document.cookie.substring(j,cEnd))
+    }
+    i++
+  }
+  return ""
+}
+
+// Add an entry to the database
+function dbAdd(mother,display,URL,indent,top,newitem) {
+  db[total] = new Object;
+  db[total].mother = mother
+  db[total].display = display
+  db[total].URL = URL
+  db[total].indent = indent
+  db[total].top = top
+  db[total].newitem = newitem
+  total++
+  }
+
+// Record current settings in cookie
+function setCurrState(setting) {
+  var expire = new Date();
+  expire.setTime(expire.getTime() + ( 7*24*60*60*1000 ) ); // expire in 1 week
+  document.cookie = "currState=" + escape(setting) + "; expires=" + expire.toGMTString();
+  }
+
+// toggles an outline mother entry, storing new value in the cookie
+function toggle(n) {
+  if (n != 0) {
+    var newString = ""
+    var expanded = current.substring(n-1,n) // of clicked item
+    newString += current.substring(0,n-1)
+    newString += expanded ^ 1 // Bitwise XOR clicked item
+    newString += current.substring(n,current.length)
+    setCurrState(newString) // write new state back to cookie
+  }
+}
+
+// returns padded spaces (in mulTIPles of 2) for indenting
+function pad(n) {
+  var result = ""
+  for (var i = 1; i <= n; i++) { result += "&nbsp;&nbsp;&nbsp;&nbsp;" }
+  return result
+}
+
+// Expand everything
+function explode() {
+  current = "";
+  initState="";
+  for (var i = 1; i < db.length; i++) {
+    initState += "1"
+    current += "1"
+    }
+  setCurrState(initState);
+  history.go(0);
+  }
+
+// Collapse everything
+function contract() {
+  current = "";
+  initState="";
+  for (var i = 1; i < db.length; i++) {
+    initState += "0"
+    current += "0"
+    }
+  setCurrState(initState);
+  history.go(0);
+  }
+
+function tree_close() {
+  window.parent.location = window.parent.content.location;
+  }
+
+// end -->
+
+
+</script>
+<TITLE>Contents</TITLE>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<link href="styles/emx_nav_top.css" rel="stylesheet" type="text/css">
+<style type="text/css">
+<!--
+body {
+	background-image: url(images/left.jpg);
+	margin-left: 5px;
+	margin-top: 5px;
+	margin-right: 5px;
+	margin-bottom: 5px;
+}
+.style1 {
+	color: #FF0000;
+	font-weight: bold;
+	font-size: 12px;
+}
+
+
+
+body,td,th {
+	color: #000000;
+}
+
+
+-->
+</style></HEAD>
+
+<BODY bgcolor=#ffffff LINK="#006666" VLINK="#004444">
+<table width=100% border=0 cellpadding=5 cellspacing=0 bordercolor="#005FA9">
+<tr>
+<td ></td>
+</tr>
+<tr>
+  <td align=left><div align="center" class="style1">
+   
+
+    </div></td>
+  </tr>
+</table>
+
+<table border=0 width=100%>
+  <tr><td>
+<font size="-1">
+
+<script LANGUAGE="JavaScript">
+<!--
+// Set the initial state if no current state or length changed
+if (current == "" || current.length != (db.length-1)) {
+  current = ""
+  initState = ""
+  for (i = 1; i < db.length; i++) {
+    initState += "0"
+    current += "0"
+    }
+  setCurrState(initState)
+  }
+var prevIndentDisplayed = 0
+var showMyDaughter = 0
+// end -->
+
+<!--
+var Outline=""
+// cycle through each entry in the outline array
+for (var i = 1; i < db.length; i++) {
+  var currIndent = db[i].indent           // get the indent level
+  var expanded = current.substring(i-1,i) // current state
+  var top = db[i].top
+  if (top == "") { top="content" }
+  // display entry only if it meets one of three criteria
+  if ((currIndent == 0 || currIndent <= prevIndentDisplayed || (showMyDaughter == 1 && (currIndent - prevIndentDisplayed == 1)))) {
+  Outline += pad(currIndent)
+
+  // Insert the appropriate GIF and HREF
+  newitem = "";
+  if (db[i].newitem) { newitem="_new"; }
+  if (!(db[i].mother)) {
+    Outline += "<IMG SRC=\"images/blank.gif\" WIDTH=16 HEIGHT=16 BORDER=0><IMG SRC=\"images/word" + newitem + ".png\" WIDTH=16 HEIGHT=16 BORDER=0>"
+    }
+  else {
+      if (current.substring(i-1,i) == 1) {
+        Outline += "<A HREF=\"javascript:history.go(0)\" onMouseOver=\"window.parent.status=\'Click to collapse\';return true;\" onClick=\"toggle(" + i + ")\">"
+        Outline += "<IMG SRC=\"images/minus.gif\" WIDTH=16 HEIGHT=16 BORDER=0><IMG SRC=\"images/open" + newitem + ".gif\" WIDTH=16 HEIGHT=16 BORDER=0>"
+        Outline += "</A>"
+        }
+      else {
+	    Outline += "<A HREF=\"javascript:history.go(0)\" onMouseOver=\"window.parent.status=\'Click to expand\';return true;\" onClick=\"toggle(" + i + ")\">"
+        Outline += "<IMG SRC=\"images/plus.gif\" WIDTH=16 HEIGHT=16 BORDER=0><IMG SRC=\"images/closed" + newitem + ".gif\" WIDTH=16 HEIGHT=16 BORDER=0>"
+        Outline += "</A>"
+        }
+      }
+    Outline += "&nbsp;";
+
+    if (db[i].URL == "" || db[i].URL == null) {
+      Outline += "" + db[i].display      // no link, just a listed item
+      }
+    else {
+      Outline += " <A HREF=\"" + db[i].URL + "\" TARGET=\"" + top + "\">" + db[i].display + "</A>"
+      }
+	// Bold if at level 0
+    if (currIndent == 0) {
+      Outline = "" + Outline + ""
+      }
+    Outline += "<BR>"
+    prevIndentDisplayed = currIndent
+    showMyDaughter = expanded
+    // if (i == 1) { Outline = ""}
+    if (db.length > 25) {
+      document.write(Outline)
+      Outline = ""
+      }
+    }
+  }
+document.write(Outline)
+// end -->
+</script>
+
+</span>
+
+
+</body>
+</html>

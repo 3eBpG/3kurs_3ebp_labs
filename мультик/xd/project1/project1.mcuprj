@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="ASCII"?>
+<MCUProject Schema="63" Class="CMCUProject" Path="" PathAbs="" ProjectType="0">
+<ProjectFolders/>
+<ProjectFiles>
+<FileItem>
+<MCUFile Class="CMCUFile" Path="&amp;ASCmain.c" PathAbs="&amp;UNIC:\important\ss\_uc5044504430439043d044f _uc604320441044f043a0430044f _uc504470442043e0431044b _uc2043d0435 _uc604380441043a04300442044c _uc50434043e043b0433043e\_uc4043f04300440044b\_uc7043c0443043b044c04420438043a\xd\project1\main.c" UseFileOptions="0" FileOptions=""/>
+</FileItem>
+</ProjectFiles>
+<BuildSettings>
+<MCUProjectBuildSettings Class="CMCUProjectBuildSettings" ToolGroupType="3" IntermediatePath="&amp;ASC.\" IntermediatePathAbs="&amp;UNIC:\important\ss\_uc5044504430439043d044f _uc604320441044f043a0430044f _uc504470442043e0431044b _uc2043d0435 _uc604380441043a04300442044c _uc50434043e043b0433043e\_uc4043f04300440044b\_uc7043c0443043b044c04420438043a\xd\project1\" OutputPath="&amp;ASC.\" OutputPathAbs="&amp;UNIC:\important\ss\_uc5044504430439043d044f _uc604320441044f043a0430044f _uc504470442043e0431044b _uc2043d0435 _uc604380441043a04300442044c _uc50434043e043b0433043e\_uc4043f04300440044b\_uc7043c0443043b044c04420438043a\xd\project1\" TargetFileType="6" SimPath="&amp;ASC.\" SimPathAbs="&amp;UNIC:\important\ss\_uc5044504430439043d044f _uc604320441044f043a0430044f _uc504470442043e0431044b _uc2043d0435 _uc604380441043a04300442044c _uc50434043e043b0433043e\_uc4043f04300440044b\_uc7043c0443043b044c04420438043a\xd\project1\" SimFile="&amp;ASCproject1.hex" CodeLoadType="0">
+<Compiler>
+<MCUToolSettings Class="CMCUToolSettings" ToolType="-1" IntermediatePath="&amp;ASC.\" IntermediatePathAbs="" OutputPath="&amp;ASC.\" OutputPathAbs="" TargetType="-1" IncludeOptions="" PreFilenameOptions="&amp;ASC--ASMLIST -G -M -N255 -P --OPT=none --CHIP=8051AH  --ERRFORMAT=&quot;error; file %f; line %l; column %c; %s&quot;  --WARNFORMAT=&quot;warning; file %f; line %l; column %c; %s&quot;  --MSGFORMAT=&quot;message; file %f; line %l; column %c; %s&quot; " PostFilenameOptions="">
+<MCULibraries/>
+</MCUToolSettings>
+</Compiler>
+<Library>
+<MCUToolSettings Class="CMCUToolSettings" ToolType="6" IntermediatePath="&amp;ASC.\" IntermediatePathAbs="" OutputPath="&amp;ASC.\" OutputPathAbs="" TargetType="7" IncludeOptions="" PreFilenameOptions="&amp;ASC r &quot;project1.lib&quot;" PostFilenameOptions="">
+<MCULibraries/>
+</MCUToolSettings>
+</Library>
+</MCUProjectBuildSettings>
+</BuildSettings>
+</MCUProject>
