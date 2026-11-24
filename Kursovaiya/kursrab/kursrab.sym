@@ -1,0 +1,66 @@
+__Lrdata 21 FFFFFFE2 DATA
+__Hrbss 21 0 DATA
+__Lrbss 20 0 DATA
+__Birdata 3 FFFFFFE2 DATA
+__Hirdata 21 FFFFFFE2 DATA
+__Lirdata 21 FFFFFFE2 DATA
+powerup 55 0 CODE
+__Htext 21 0
+__Ltext 21 0
+__Hcode 21 0
+__Lcode 21 0
+__Hdata 100 0 CODE
+__Hconst 100 0 CODE
+__Ldata 100 0 CODE
+__Lconst 100 0 CODE
+__Bbss 21 0 XDATA
+__Hbss 21 0 XDATA
+__Hstrings 100 0 CODE
+__Lbss 21 0 XDATA
+__Lstrings 100 0 CODE
+__S0 100 0
+start1 47 0 CODE
+__Hnvram 21 0 XDATA
+small_model 1 0
+__Lnvram 21 0 XDATA
+__Hheap 21 0 XDATA
+__Lheap 21 0 XDATA
+_main 3 0 CODE
+?a_main 20 0 DATA
+_exit 52 0 CODE
+start 0 0 CODE
+intlevel0 0 0
+__Brbit 20 20 BITSEG
+__Hrbit 0 20 BITSEG
+intlevel1 0 0
+__Hvectors 3 0 CODE
+__Lrbit 0 20 BITSEG
+__Lvectors 0 0 CODE
+__Bidata 21 0 DATA
+__Hidata 21 0 DATA
+__Lidata 21 0 DATA
+stack_internal 1 0
+__Brdata 3 FFFFFFE2 DATA
+__Hrdata 21 FFFFFFE2 DATA
+%segments
+vectors 0 57 CODE
+rbit 0 0 BITSEG
+%locals
+C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main_0.obj
+C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main.c
+4 3 0 CODE
+8 5 0 CODE
+9 C 0 CODE
+10 F 0 CODE
+12 11 0 CODE
+15 14 0 CODE
+16 16 0 CODE
+17 19 0 CODE
+19 1B 0 CODE
+21 20 0 CODE
+22 28 0 CODE
+23 30 0 CODE
+26 32 0 CODE
+27 3A 0 CODE
+7 42 0 CODE
+30 44 0 CODE
