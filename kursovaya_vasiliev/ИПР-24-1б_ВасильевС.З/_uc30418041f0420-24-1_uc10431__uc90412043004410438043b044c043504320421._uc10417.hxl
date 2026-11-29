@@ -3,7 +3,7 @@
  Unused memory ranges:
   58h - 7Fh
   
- C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\kursrab.hex ranges:
+ C:\github\3KURS_~1\KURSOV~1\-24-1_~1\_uc30418041f0420-24-1_uc10431__uc90412043004410438043b044c043504320421._uc10417.hex ranges:
   0h - 57h
   
 ### Hex Memory Map ###
@@ -16,6 +16,6 @@
   C = Stored checksum result
   T = Trailing code
   & = Find & replace opcode
-  1 = C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\kursrab.hex
+  1 = C:\github\3KURS_~1\KURSOV~1\-24-1_~1\_uc30418041f0420-24-1_uc10431__uc90412043004410438043b044c043504320421._uc10417.hex
 00000000: 1111111111111111111111111111111111111111111111111111111111111111
 00000040: 111111111111111111111111----------------------------------------

@@ -46,8 +46,8 @@ __Hrdata 21 FFFFFFE2 DATA
 vectors 0 57 CODE
 rbit 0 0 BITSEG
 %locals
-C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main_0.obj
-C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main.c
+C:\github\3KURS_~1\KURSOV~1\-24-1_~1\main_0.obj
+C:\github\3KURS_~1\KURSOV~1\-24-1_~1\main.c
 4 3 0 CODE
 8 5 0 CODE
 9 C 0 CODE

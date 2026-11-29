@@ -1,7 +1,7 @@
 
 
 HI-TECH Software 8051 Macro Assembler V9.60                                Page 1
-                                                       Mon Nov 23 23:22:23 2026
+                                                       Tue Nov 24 10:31:57 2026
 
      1                           	psect	idata,class=DATA,space=1,limit=080h
      2                           	psect	irdata,class=DATA,limit=080h
@@ -10,8 +10,8 @@ HI-TECH Software 8051 Macro Assembler V9.60                                Page 
      5                           	global	stack_internal
      6                           	psect	text,class=CODE
      7                           	psect	text
-     8                           	file	"C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KUR
-                                 SOV~1\kursrab\main.c"
+     8                           	file	"C:\github\3KURS_~1\KURSOV~1\-24-1_~1\main
+                                 .c"
      9                           	line	4
     10  00003                     _main:
     11  00003  80 40              	j	f1411
@@ -272,7 +272,7 @@ HI-TECH Software 8051 Macro Assembler V9.60                                Page 
 
 
 HI-TECH Software 8051 Macro Assembler V9.60                                Page 2
-Symbol Table                                           Mon Nov 23 23:22:23 2026
+Symbol Table                                           Tue Nov 24 10:31:57 2026
 
        ?a_main 00020              _B 000F0              l2 00044  
             l3 00042              l4 00005              l5 00044  

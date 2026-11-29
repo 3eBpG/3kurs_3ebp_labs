@@ -3,14 +3,14 @@ HI-TECH Software 8051-C Compiler V9.60
 Linker command line:
 
 --edf=C:\PROGRA~2\HI-TEC~1\HC51\9.60\dat\en_msgs.txt \
-  -h+C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\kursrab.sym -z \
-  -Q8051AH -ol.obj \
-  -MC:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\kursrab.map -E1 \
-  -ver=8051-C#V9.60 -ACODE=00h-0FFFh -pvectors=00h \
+  -h+C:\github\3KURS_~1\KURSOV~1\-24-1_~1\_uc30418041f0420-24-1_uc10431__uc90412043004410438043b044c043504320421._uc10417.sym \
+  -z -Q8051AH -ol.obj \
+  -MC:\github\3KURS_~1\KURSOV~1\-24-1_~1\_uc30418041f0420-24-1_uc10431__uc90412043004410438043b044c043504320421._uc10417.map \
+  -E1 -ver=8051-C#V9.60 -ACODE=00h-0FFFh -pvectors=00h \
   -prbit=0/20h,rbss,rdata/CODE,irdata/CODE,idata/rbss -pbss=XDATA/idata \
   -pdata=CODE+100h -pconst=CODE+100h -pstrings=CODE+100h -pnvram=bss,heap \
-  C:\Users\iamno\AppData\Local\Temp\s4do.obj \
-  C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main_0.obj \
+  C:\Users\3ebp\AppData\Local\Temp\sdb8.obj \
+  C:\github\3KURS_~1\KURSOV~1\-24-1_~1\main_0.obj \
   C:\PROGRA~2\HI-TEC~1\HC51\9.60\lib\51--nsc.lib 
 
 Object code version is 3.8
@@ -23,10 +23,10 @@ Call graph:
 *    _main size 0,1 offset 0
 
 		Name          Link     Load   Length Selector Space Scale
-C:\Users\iamno\AppData\Local\Temp\s4do.obj
+C:\Users\3ebp\AppData\Local\Temp\sdb8.obj
 		vectors          0        0        3       0     0
 		text            47       47        E       0     0
-C:\IMPORT~1\ss\0A9D~1\3297~1\LABSUN~1\KURSOV~1\kursrab\main_0.obj
+C:\github\3KURS_~1\KURSOV~1\-24-1_~1\main_0.obj
 		text             3        3       44       0     0
 
 C:\PROGRA~2\HI-TEC~1\HC51\9.60\lib\51--nsc.lib
