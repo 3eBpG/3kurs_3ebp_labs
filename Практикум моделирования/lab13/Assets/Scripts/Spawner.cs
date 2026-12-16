@@ -2,17 +2,23 @@ using UnityEngine;
 
 public class Spawner : MonoBehaviour
 {
-    public GameObject[] details;       // массив префабов деталей
-    public GameObject[] spawnPoints;   // массив точек генерации
-    public float timeBtwSpawns = 2f;   // интервал между спавнами (сек)
+    public GameObject[] details;
+    public GameObject[] spawnPoints;
+    public float timeBtwSpawns = 3f;
+
+    public FailZone fz;
+    public float failDetailPr;
 
     private int rand;
     private int randPosition;
     private float tempTime;
+    private int detailCount;
 
     void Start()
     {
         tempTime = timeBtwSpawns;
+        failDetailPr = 0f;
+        detailCount = 0;
     }
 
     void Update()
@@ -26,11 +32,23 @@ public class Spawner : MonoBehaviour
             randPosition = Random.Range(0, spawnPoints.Length);
 
             Instantiate(details[rand], spawnPoints[randPosition].transform.position, Quaternion.identity);
+
+            if (details[rand].CompareTag("Detail_1"))
+            {
+                detailCount++;
+            }
+
             tempTime = timeBtwSpawns;
         }
         else
         {
             tempTime -= Time.deltaTime;
+        }
+
+        // Обновляем процент «необслуженных» деталей
+        if (detailCount != 0 && fz != null)
+        {
+            failDetailPr = ((float)fz.failDetail / (float)detailCount) * 100f;
         }
     }
 }

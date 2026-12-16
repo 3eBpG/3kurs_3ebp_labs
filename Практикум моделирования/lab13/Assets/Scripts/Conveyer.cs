@@ -18,7 +18,7 @@ public class Conveyer : MonoBehaviour
         {
             mt.mainTextureOffset = new Vector2(Time.time * textureSpeed * Time.fixedDeltaTime, 0f);
         }
-
+        onConveyer.RemoveAll(item => item == null);
         for (int i = 0; i < onConveyer.Count; i++)
         {
             Rigidbody rb = onConveyer[i].GetComponent<Rigidbody>();

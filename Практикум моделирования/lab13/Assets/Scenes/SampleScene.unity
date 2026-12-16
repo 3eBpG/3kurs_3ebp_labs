@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 2179300}
   - component: {fileID: 2179299}
   - component: {fileID: 2179298}
+  - component: {fileID: 2179302}
   m_Layer: 0
   m_Name: FailZone
   m_TagString: Untagged
@@ -227,6 +228,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2179302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2179297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77776116e6f0fbc48ad23274bb432b30, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  failDetail: 0
 --- !u!1 &15927518
 GameObject:
   m_ObjectHideFlags: 0
@@ -387,8 +401,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: -6.5011578}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 53.7741, y: -7.3778}
+  m_SizeDelta: {x: 48.3073, y: 16.5192}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &20455209
 MonoBehaviour:
@@ -433,7 +447,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 20455210}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onShoulderSpeedButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &20455210
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -792,8 +818,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: -21.617186}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 53.172424, y: -22.303799}
+  m_SizeDelta: {x: 47.1038, y: 16.1392}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &253044314
 MonoBehaviour:
@@ -838,7 +864,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 253044315}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onElbowSpeedButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &253044315
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -905,8 +943,8 @@ RectTransform:
   m_GameObject: {fileID: 322075959}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.53, y: 0.53, z: 0.53}
-  m_ConstrainProportionsScale: 1
+  m_LocalScale: {x: 0.47, y: 0.54, z: 0.54}
+  m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1471990592}
   - {fileID: 869478767}
@@ -914,8 +952,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 8.5561, y: 8.067812}
-  m_SizeDelta: {x: 83.1624, y: 28.808}
+  m_AnchoredPosition: {x: 6.21, y: 7.851}
+  m_SizeDelta: {x: 101.1456, y: 29.626}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &322075961
 MonoBehaviour:
@@ -1109,13 +1147,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.2516298, y: -0.20321581, z: 0.054128524, w: 0.94469887}
-  m_LocalPosition: {x: 3.6, y: 4.4, z: -4.8}
+  m_LocalRotation: {x: 0.16483404, y: -0.48792568, z: 0.09440133, w: 0.8519664}
+  m_LocalPosition: {x: 8.93, y: 3.4, z: -5.55}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 29.83, y: -24.28, z: 0}
+  m_LocalEulerAnglesHint: {x: 21.9, y: -59.6, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1926,6 +1964,8 @@ MonoBehaviour:
   - {fileID: 632224567}
   - {fileID: 1326160503}
   timeBtwSpawns: 3
+  fz: {fileID: 2179302}
+  failDetailPr: 0
 --- !u!4 &611189101
 Transform:
   m_ObjectHideFlags: 0
@@ -2299,7 +2339,7 @@ RectTransform:
   m_GameObject: {fileID: 717736344}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.53, y: 0.53, z: 0.53}
+  m_LocalScale: {x: 0.45, y: 0.45, z: 0.45}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 926511592}
@@ -2308,8 +2348,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 8.5561, y: -6.6321697}
-  m_SizeDelta: {x: 83.1624, y: 28.808}
+  m_AnchoredPosition: {x: 4.704, y: -7.1778}
+  m_SizeDelta: {x: 116.8287, y: 31.361}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &717736346
 MonoBehaviour:
@@ -2612,8 +2652,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: 8.198824}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 54.30799, y: 7.174702}
+  m_SizeDelta: {x: 49.375, y: 16.8142}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &854393223
 MonoBehaviour:
@@ -2658,7 +2698,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 854393224}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onColumnSpeedButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &854393224
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3117,7 +3169,7 @@ RectTransform:
   m_GameObject: {fileID: 1030260282}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.53, y: 0.53, z: 0.53}
+  m_LocalScale: {x: 0.52, y: 0.52, z: 0.52}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 1666302197}
@@ -3126,8 +3178,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 8.5561, y: -21.748188}
-  m_SizeDelta: {x: 83.1624, y: 28.808}
+  m_AnchoredPosition: {x: 1.9684, y: -22.1774}
+  m_SizeDelta: {x: 111.0072, y: 30.4282}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1030260284
 MonoBehaviour:
@@ -3271,8 +3323,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: -36.70117}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 53.774, y: -37.4216}
+  m_SizeDelta: {x: 48.308, y: 16.2069}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1085772220
 MonoBehaviour:
@@ -3317,7 +3369,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1085772221}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onSpawnTimeButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1085772221
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3819,8 +3883,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 8.5561, y: -36.832172}
-  m_SizeDelta: {x: 83.1624, y: 28.808}
+  m_AnchoredPosition: {x: 6.5763, y: -37.7477}
+  m_SizeDelta: {x: 90.6332, y: 32.263}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1370867727
 MonoBehaviour:
@@ -3964,8 +4028,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: 23.05063}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 54.308, y: 22.1955}
+  m_SizeDelta: {x: 49.375, y: 16.4763}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1387228546
 MonoBehaviour:
@@ -4010,7 +4074,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1387228547}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onConveyer2SpeedButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1387228547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4488,6 +4564,7 @@ GameObject:
   - component: {fileID: 1492710185}
   - component: {fileID: 1492710184}
   - component: {fileID: 1492710183}
+  - component: {fileID: 1492710187}
   m_Layer: 0
   m_Name: EndZone
   m_TagString: Untagged
@@ -4584,6 +4661,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1492710187
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1492710182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17116ae986c8c7941a810ae6bae9cedd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  avgTimeInSystem: 0
 --- !u!1 &1495835909
 GameObject:
   m_ObjectHideFlags: 0
@@ -4733,7 +4823,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.5}
+  m_AnchoredPosition: {x: 0, y: -0.49999905}
   m_SizeDelta: {x: -20, y: -13}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1666302198
@@ -5087,8 +5177,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 51.798, y: 37.99881}
-  m_SizeDelta: {x: 44.355, y: 14.766}
+  m_AnchoredPosition: {x: 54.3079, y: 37.2731}
+  m_SizeDelta: {x: 49.3749, y: 16.2174}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1719416454
 MonoBehaviour:
@@ -5133,7 +5223,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1719416455}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1775643366}
+        m_TargetAssemblyTypeName: MenuUI, Assembly-CSharp
+        m_MethodName: onConveyerSpeedButtonClick
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1719416455
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5604,6 +5706,7 @@ GameObject:
   - component: {fileID: 1775643364}
   - component: {fileID: 1775643363}
   - component: {fileID: 1775643362}
+  - component: {fileID: 1775643366}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -5695,6 +5798,32 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1775643366
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1775643361}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca4356b9c615eda42b6c818f706cf1c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  conveyerSpeedInputField: {fileID: 577929623}
+  conveyer2SpeedInputField: {fileID: 1757215585}
+  columnSpeedInputField: {fileID: 322075961}
+  shoulderSpeedInputField: {fileID: 717736346}
+  elbowSpeedInputField: {fileID: 1030260284}
+  spawnTimeInputField: {fileID: 1370867727}
+  conv: {fileID: 1022304132}
+  conv2: {fileID: 23611269}
+  column: {fileID: 1269996791}
+  ik: {fileID: 1773290717}
+  failDetailPr: {fileID: 856402150}
+  avgTimeInSystem: {fileID: 707169666}
+  ez: {fileID: 1492710187}
+  sp: {fileID: 611189100}
 --- !u!1 &1808214720
 GameObject:
   m_ObjectHideFlags: 0
@@ -6078,7 +6207,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -0.5}
+  m_AnchoredPosition: {x: 0, y: -0.49999905}
   m_SizeDelta: {x: -20, y: -13}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2096725763
